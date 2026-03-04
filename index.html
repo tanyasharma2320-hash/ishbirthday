@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Encrypted Transmission</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: monospace;
+  background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.65);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 16px;
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  cursor: pointer;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+  color: black;
+}
+
+.message {
+  display: none;
+  max-width: 600px;
+  line-height: 1.8;
+  font-size: 18px;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h2>Incoming Encrypted Transmission</h2>
+<p>Origin: 5896 kms away</p>
+
+<button onclick="unlock()">Initialize Birthday Protocol</button>
+
+<div id="msg" class="message">
+<br>
+🎉 Happy Birthday, Ish 🎉
+<br><br>
+Smile status: Detected.<br>
+Board query still active: “where’s the board?”<br><br>
+Across 5896 kms, signal strength remains stable.<br><br>
+You are my white paint — the one I’ll always need to soften my bolds.
+<br><br>
+Stay brilliant.<br>
+Stay you.<br>
+Stay synced with me.
+<br><br>
+— Transmission Complete ❤️
+</div>
+
+<audio id="music">
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+function unlock() {
+  document.getElementById("msg").style.display = "block";
+  document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
